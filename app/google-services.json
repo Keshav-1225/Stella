@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "117457479176",
+    "project_id": "com-example-stella-5055d",
+    "storage_bucket": "com-example-stella-5055d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117457479176:android:ee37ece6dc1d8800e0d3bd",
+        "android_client_info": {
+          "package_name": "com.example.stella"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhXWubJ4xfmMu8cQRVq3RQTk6IMJIkkrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
